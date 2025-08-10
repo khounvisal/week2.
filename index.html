@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Info Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>Welcome to My Personal Info Page</h1>
+        <nav>
+            <a href="#table">Table</a>
+            <a href="#form">Form</a>
+            <a href="#photo">Photo</a>
+        </nav>
+    </header>
+
+    <!-- Table Section -->
+    <section id="table" class="card">
+        <h2>Sample Table</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Gender</th>
+                    <th>Date of Birth</th>
+                    <th>Email</th>
+                    <th>Country</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Layla</td>
+                    <td>Femal</td>
+                    <td>12-09-2002</td>
+                    <td>layla@gmail.com</td>
+                    <td>UK</td>
+                </tr>
+                <tr>
+                    <td>angela</td>
+                    <td>Femal</td>
+                    <td>25-04-1999</td>
+                    <td>angela@gmail.com</td>
+                    <td>Brazil</td>
+                </tr>
+                <tr>
+                    <td>Alucard</td>
+                    <td>Male</td>
+                    <td>05-02-1985</td>
+                    <td>alucard@gmail.com</td>
+                    <td>Canada</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Form Section -->
+    <section id="form" class="card">
+        <h2>Fill Your Info</h2>
+        <form>
+            <label>First Name:</label>
+            <input type="text" name="fname">
+
+            <label>Last Name:</label>
+            <input type="text" name="lname">
+
+            <label>Email:</label>
+            <input type="email" name="email">
+
+            <label>Date of Birth:</label>
+            <input type="date" name="dob">
+
+            <label>Gender:</label>
+            <div class="gender-group">
+                <input type="radio" name="gender" value="male"> Male
+                <input type="radio" name="gender" value="female"> Female
+            </div>
+
+            <label>Country:</label>
+            <select name="country">
+                <option value="Cambodia">UK</option>
+                <option value="USA">Brazil</option>
+                <option value="Portugal">Canada</option>
+            </select>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="card">
+        <h2>Contact Me!</h2>
+        <p>Email: visalkhoun802@gmail.com</p>
+        <p>Phone Number : +855 070653295</p>
+        <p>Location : Cambodia</p>
+    </section>
+</body>
+</html>
